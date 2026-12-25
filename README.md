@@ -1,6 +1,6 @@
 # Hey, I'm Kambiz 👋
 
-I enjoy writing code, solving engineering problems, and turning ideas into useful software. Much of my work revolves around building technology within the **Genyleap ecosystem**. I'm also inspired by art, design, nature, and the creativity behind great engineering.
+I enjoy writing code, solving engineering problems, and turning ideas into something real. I also love writing, sharing knowledge, and exploring ideas through books and articles. Much of my work revolves around building technology within the Genyleap ecosystem, inspired by art, design, nature, and engineering.
 
 On the Internet, I'm better known as [COMPΞZ](https://github.com/thecompez) — my longtime nickname.
 
