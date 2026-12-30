@@ -6,6 +6,27 @@ On the Internet, I'm better known as [COMPΞZ](https://github.com/thecompez) —
 
 **Always curious. Always creating.** ✨
 
+### Support My Work
+<p align="center">
+  <a href="https://link.metamask.io/send/0x2a3d6f8c1fc4AcDcf3A75d19b445bae02F03676B@8453/transfer?address=0x9b9E187C1B10A88C04F21A5F9DE0Ff1CA46AA589">
+    <img src="https://img.shields.io/badge/DONATE%20WITH-%24GENY%20TOKEN-7557E8?style=for-the-badge&logo=base&logoColor=white&labelColor=161B22" alt="Donate with $GENY token" />
+  </a>
+</p>
+
+<p align="center">
+  <img src="./assets/geny-donation-qr.png"
+       width="220"
+       alt="Donate with $GENY on Base" />
+  <br />
+  <sub>Scan to donate with $GENY · Base Mainnet</sub>
+</p>
+
+<p align="center">
+  <code>0x9b9E187C1B10A88C04F21A5F9DE0Ff1CA46AA589</code>
+  <br />
+  <sub>Direct donations via Rabby, MetaMask or other Base-compatible wallets.</sub>
+</p>
+
 ### How to reach me
 
 [![Email](https://img.shields.io/badge/Email-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:kambiz.ceo@gmail.com)
