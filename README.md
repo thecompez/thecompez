@@ -24,7 +24,11 @@ On the Internet, I'm better known as [COMPΞZ](https://github.com/thecompez) —
 <p align="center">
   <code>0x9b9E187C1B10A88C04F21A5F9DE0Ff1CA46AA589</code>
   <br />
-  <sub>Direct donations via Rabby, MetaMask or other Base-compatible wallets.</sub>
+  <sub>Direct donations USDC or GENY via Rabby, MetaMask or other Base-compatible wallets.</sub>
+  <br />
+  <sub>Don't have $GENY yet? Grab yours right now directly from our official exchange page!</sub>
+  <br />
+  <a href="https://genyleap.com/token/exchange">Genyleap Exchange</a>
 </p>
 
 ### How to reach me
